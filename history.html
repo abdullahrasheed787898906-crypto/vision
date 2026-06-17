@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Origins & Evolution — Internet History</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav class="navbar" id="mainNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🌐</div><span class="nav-logo-text">INTERNET<span>HISTORY</span></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="history.html">Origins</a></li><li><a href="modern.html">Modern Era</a></li><li><a href="future.html">Future</a></li><li><a href="people.html">People</a></li><li><a href="unconnected.html">Unconnected</a></li><li><a href="impact.html">Impact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">Home</a><a href="history.html" onclick="toggleMenu()">Origins</a><a href="modern.html" onclick="toggleMenu()">Modern Era</a><a href="future.html" onclick="toggleMenu()">Future</a><a href="people.html" onclick="toggleMenu()">People</a><a href="unconnected.html" onclick="toggleMenu()">Unconnected</a><a href="impact.html" onclick="toggleMenu()">Impact</a>
+</div>
+
+<section class="page-hero">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 40% 70% at 80% 50%,rgba(255,184,48,0.07),transparent 70%);pointer-events:none;"></div>
+  <div class="page-hero-inner">
+    <p class="page-tag">Chapter 01 — Origins</p>
+    <h1>WHERE IT ALL<br><em>BEGAN</em></h1>
+    <p>The internet did not emerge overnight. It grew from a Cold War military experiment into the backbone of modern civilisation — one packet of data at a time.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">The Beginning</p>
+    <h2 class="section-title reveal">ARPANET — <em>The First Connection</em></h2>
+    <div class="two-col">
+      <div>
+        <p class="section-desc reveal">In 1969, the United States Department of Defense funded a project called ARPANET — Advanced Research Projects Agency Network. The goal was simple but revolutionary: create a communications network that could survive a nuclear attack by routing data around damaged nodes.</p>
+        <p class="section-desc reveal" style="margin-top:1.2rem;">On October 29, 1969, the first message was sent from UCLA to Stanford Research Institute. The system crashed after just two letters — "LO" — but the age of networked computing had begun.</p>
+        <div class="terminal reveal" style="margin-top:2rem;">
+          <div class="terminal-bar">
+            <div class="terminal-dot"></div><div class="terminal-dot"></div><div class="terminal-dot"></div>
+            <span class="terminal-title">ARPANET — First Login Attempt — Oct 29, 1969</span>
+          </div>
+          <div class="terminal-body">
+            <div><span class="t-label">UCLA&gt;</span> <span class="type-line" data-text="LOGIN">LOGIN</span></div>
+            <div><span class="t-muted">Transmitting to Stanford Research Institute...</span></div>
+            <div><span class="t-label">SRI&gt;</span> <span class="type-line" data-text="Received: L">Received: L</span></div>
+            <div><span class="t-label">SRI&gt;</span> <span class="type-line" data-text="Received: O">Received: O</span></div>
+            <div><span class="t-amber">⚠ SYSTEM CRASH — Only 2 letters transmitted</span></div>
+            <div><span class="t-muted">— But history had already been made.</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="stat-row reveal" style="grid-template-columns:1fr 1fr;margin-top:0;border:1.5px solid var(--border);">
+          <div class="stat-box"><div class="stat-num" data-target="4">4</div><div class="stat-label">First Nodes (1969)</div></div>
+          <div class="stat-box"><div class="stat-num" data-target="1969">1969</div><div class="stat-label">Year Founded</div></div>
+          <div class="stat-box"><div class="stat-num" data-target="23">23</div><div class="stat-label">Nodes by 1971</div></div>
+          <div class="stat-box"><div class="stat-num" data-target="2">2</div><div class="stat-label">Letters in First Message</div></div>
+        </div>
+        <div class="quote-block reveal" style="margin-top:1.5rem;">
+          <p class="quote-text">"We set out to share research. We accidentally invented the foundation of the modern world."</p>
+          <p class="quote-source">— ARPANET Researcher, 1970s</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section" style="background:var(--deep);border-top:1.5px solid var(--border);">
+  <div class="section-inner">
+    <p class="section-label reveal">Full Timeline</p>
+    <h2 class="section-title reveal">From Military Network<br><em>to Global Infrastructure</em></h2>
+    <div class="timeline" style="margin-top:3rem;padding-left:2rem;">
+      <div class="timeline-item">
+        <div class="timeline-dot">1957</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1957</div>
+          <div class="timeline-title">Sputnik Sparks the Race</div>
+          <p class="timeline-text">The Soviet Union launches Sputnik, the first artificial satellite. The US responds by creating ARPA (Advanced Research Projects Agency) to maintain technological superiority.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1969</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1969</div>
+          <div class="timeline-title">ARPANET Goes Live</div>
+          <p class="timeline-text">The first ARPANET connection is made between UCLA and Stanford. The network uses packet switching — breaking data into small chunks and routing them independently — a revolutionary idea.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1971</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1971</div>
+          <div class="timeline-title">First Email Sent</div>
+          <p class="timeline-text">Ray Tomlinson sends the first email between two computers on ARPANET and introduces the "@" symbol to separate user names from host names. Email becomes the internet's first killer app.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1983</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1983</div>
+          <div class="timeline-title">TCP/IP — The Internet's Language</div>
+          <p class="timeline-text">ARPANET adopts TCP/IP (Transmission Control Protocol/Internet Protocol), creating a universal language for all computers to communicate. This is considered the true "birth" of the internet as we know it.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1989</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1989</div>
+          <div class="timeline-title">Tim Berners-Lee Invents the Web</div>
+          <p class="timeline-text">A British scientist at CERN proposes a "WorldWideWeb" — a system of hyperlinked documents accessible via the internet. He creates HTML, HTTP, and the first web browser, transforming a military network into a public information system.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1991</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1991</div>
+          <div class="timeline-title">The Web Goes Public</div>
+          <p class="timeline-text">The first website — info.cern.ch — goes online. The internet is now open to the public. Within years, anyone with a phone line and a modem can connect to the global network.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1994</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1994</div>
+          <div class="timeline-title">The Browser Wars Begin</div>
+          <p class="timeline-text">Netscape Navigator launches, making the web accessible to ordinary people. Amazon and Yahoo! are founded. The dot-com era ignites as businesses rush to stake their claim online.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">1998</div>
+        <div class="timeline-content">
+          <div class="timeline-year">1998</div>
+          <div class="timeline-title">Google Changes Everything</div>
+          <p class="timeline-text">Larry Page and Sergey Brin found Google in a garage. Their PageRank algorithm makes finding information on the rapidly growing web simple and reliable, reshaping how humanity accesses knowledge.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">2004</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2004</div>
+          <div class="timeline-title">Web 2.0 — The Social Internet</div>
+          <p class="timeline-text">Facebook launches. YouTube, Twitter follow. The internet transforms from a place you read to a place you participate in. User-generated content, social networks, and the sharing economy redefine online life.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">2007</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2007</div>
+          <div class="timeline-title">The iPhone Era — Internet in Your Pocket</div>
+          <p class="timeline-text">Apple launches the iPhone. Mobile internet explodes. By 2015, more people access the internet via mobile than desktop. The internet is no longer something you sit at — it travels with you everywhere.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot">2020</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2020</div>
+          <div class="timeline-title">Pandemic Proves the Internet's Necessity</div>
+          <p class="timeline-text">COVID-19 lockdowns demonstrate that the internet is no longer optional. Zoom calls replace meetings, online shopping replaces stores, and remote work becomes the norm overnight. 800 million new users come online.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="nav-pills reveal">
+      <a href="modern.html" class="nav-pill amber-pill"><span>→ Next: Modern Era & AI</span></a>
+      <a href="index.html" class="nav-pill"><span>← Back to Home</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><div class="footer-brand">INTERNET<span>HISTORY</span></div><p class="footer-desc">Tracing the path from ARPANET to the age of artificial intelligence.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="history.html">Origins</a><a href="modern.html">Modern Era</a><a href="future.html">Future</a><a href="people.html">People</a><a href="unconnected.html">Unconnected</a><a href="impact.html">Impact</a></div>
+  </div>
+  <div class="footer-bottom"><span class="footer-copy">© 2026 INTERNET HISTORY</span><span class="footer-copy">EDUCATIONAL PROJECT</span></div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

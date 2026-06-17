@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internet History — The Complete Story</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav class="navbar" id="mainNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">🌐</div>
+      <span class="nav-logo-text">INTERNET<span>HISTORY</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="history.html">Origins</a></li>
+      <li><a href="modern.html">Modern Era</a></li>
+      <li><a href="future.html">Future</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="unconnected.html">Unconnected</a></li>
+      <li><a href="impact.html">Impact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">Home</a>
+  <a href="history.html" onclick="toggleMenu()">Origins</a>
+  <a href="modern.html" onclick="toggleMenu()">Modern Era</a>
+  <a href="future.html" onclick="toggleMenu()">Future</a>
+  <a href="people.html" onclick="toggleMenu()">People</a>
+  <a href="unconnected.html" onclick="toggleMenu()">Unconnected</a>
+  <a href="impact.html" onclick="toggleMenu()">Impact</a>
+</div>
+
+<!-- HERO -->
+<section style="min-height:100vh;display:flex;align-items:center;padding:120px 2rem 80px;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 30% 50%,rgba(0,212,255,0.1) 0%,transparent 70%);pointer-events:none;"></div>
+  <div style="position:absolute;right:-100px;top:50%;transform:translateY(-50%);font-family:'Bebas Neue',sans-serif;font-size:28vw;color:rgba(0,212,255,0.03);letter-spacing:-.02em;pointer-events:none;line-height:1;">NET</div>
+  <div style="max-width:1280px;margin:0 auto;width:100%;">
+    <p style="font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.25em;color:var(--cyan);margin-bottom:1.5rem;display:flex;align-items:center;gap:10px;">
+      <span style="display:block;width:28px;height:1px;background:var(--cyan);"></span>
+      EST. 1969 — ARPANET TO AI
+    </p>
+    <h1 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(4rem,13vw,11rem);line-height:.88;letter-spacing:.02em;margin-bottom:2rem;">
+      THE STORY<br>OF THE<br><span style="color:transparent;-webkit-text-stroke:1.5px var(--cyan);">INTERNET</span>
+    </h1>
+    <p style="font-family:'Space Mono',monospace;font-size:1rem;line-height:1.85;color:var(--muted);max-width:520px;margin-bottom:3rem;">
+      From a four-node military experiment in 1969 to a global nervous system connecting 5.4 billion people — explore the most transformative technology in human history.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;">
+      <a href="history.html" class="nav-pill amber-pill"><span>⚡ Begin the Journey</span></a>
+      <a href="impact.html" class="nav-pill"><span>📊 See the Impact</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK STATS -->
+<section class="section" style="padding-top:0;">
+  <div class="section-inner">
+    <div class="stat-row reveal">
+      <div class="stat-box">
+        <div class="stat-num" data-target="5400000000" data-suffix="">5.4B</div>
+        <div class="stat-label">Internet Users Worldwide</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-target="67" data-suffix="%">67%</div>
+        <div class="stat-label">World Population Online</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-target="1969" data-suffix="">1969</div>
+        <div class="stat-label">Year Internet Was Born</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-target="4" data-suffix="">4</div>
+        <div class="stat-label">First ARPANET Nodes</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-target="330" data-suffix="M">330M</div>
+        <div class="stat-label">Domain Names Registered</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPLORE SECTIONS -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label reveal">Explore All Chapters</p>
+    <h2 class="section-title reveal">Everything You Need to Know<br><em>About the Internet</em></h2>
+    <div class="card-grid reveal" style="margin-top:3rem;">
+      <a href="history.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">📡</span>
+          <div class="card-title">Origins & Evolution</div>
+          <div class="card-text">From ARPANET's first four nodes to the World Wide Web — trace every breakthrough in internet history.</div>
+          <span class="card-year">1969 → 2000</span>
+        </div>
+      </a>
+      <a href="modern.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">🤖</span>
+          <div class="card-title">Robotics, AI & Chatbots</div>
+          <div class="card-text">How the modern internet is being reshaped by artificial intelligence, machine learning and autonomous systems.</div>
+          <span class="card-year">2000 → TODAY</span>
+        </div>
+      </a>
+      <a href="future.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">🚀</span>
+          <div class="card-title">The Future of the Internet</div>
+          <div class="card-text">Web3, Metaverse, satellite internet, brain-computer interfaces — what comes next for our connected world.</div>
+          <span class="card-year">2025 → 2050</span>
+        </div>
+      </a>
+      <a href="people.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">👥</span>
+          <div class="card-title">How People Adapt</div>
+          <div class="card-text">The human story — how communities, businesses, and individuals have transformed their lives through connectivity.</div>
+          <span class="card-year">HUMAN STORIES</span>
+        </div>
+      </a>
+      <a href="unconnected.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">📶</span>
+          <div class="card-title">The Unconnected World</div>
+          <div class="card-text">2.7 billion people remain offline. What they miss, how they adapt, and how we can reach them.</div>
+          <span class="card-year">2.7B OFFLINE</span>
+        </div>
+      </a>
+      <a href="impact.html" style="text-decoration:none;">
+        <div class="card">
+          <span class="card-icon">⚖️</span>
+          <div class="card-title">Pros, Cons & Impact</div>
+          <div class="card-text">A balanced look at what the internet has given us and what it has taken away — and where it leads from here.</div>
+          <span class="card-year">BALANCED VIEW</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- OPENING QUOTE -->
+<section class="section" style="background:var(--deep);border-top:1.5px solid var(--border);border-bottom:1.5px solid var(--border);">
+  <div class="section-inner">
+    <div class="quote-block reveal">
+      <p class="quote-text">"The internet is becoming the town square for the global village of tomorrow."</p>
+      <p class="quote-source">— Bill Gates</p>
+    </div>
+    <div class="quote-block reveal">
+      <p class="quote-text">"The web does not just connect machines, it connects people."</p>
+      <p class="quote-source">— Tim Berners-Lee, Inventor of the World Wide Web</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">INTERNET<span>HISTORY</span></div>
+      <p class="footer-desc">An educational exploration of the world's most transformative technology — from its military origins to an AI-powered future.</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="history.html">Origins</a>
+      <a href="modern.html">Modern Era</a>
+      <a href="future.html">Future</a>
+      <a href="people.html">People</a>
+      <a href="unconnected.html">Unconnected</a>
+      <a href="impact.html">Impact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 INTERNET HISTORY — EDUCATIONAL PROJECT</span>
+    <span class="footer-copy">BUILT WITH PURPOSE</span>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
